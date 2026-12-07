@@ -54,14 +54,10 @@
 
 ## Bảo vệ dữ liệu cá nhân
 
-Điền ở Ngày 6.
-
-> Thay dòng "Điền ở Ngày 6." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Cơ sở pháp lý cho ba hoạt động xử lý chính của CaseCo, theo Luật 91/2025 (Điều 9 hoặc Điều 19): <...>
-> - Cách xin, lưu bằng chứng và cho rút lại sự đồng ý (theo từng mục đích, không mặc định): <...>
-> - Quy trình yêu cầu của chủ thể: kênh nhận, cách xác minh, owner chịu hạn, thời hạn theo Nghị định 356 Điều 5: <link ngay-06/ban-do-muc-dich.csv>
-> - Danh sách các chặng chuyển dữ liệu ra nước ngoài và tình trạng hồ sơ đánh giá: <...>
-> - DPIA đã làm, kết luận, rủi ro còn lại và người ký: <link ngay-06/dpia.md>
-> - Kỹ thuật tăng cường quyền riêng tư cho dữ liệu chia sẻ, công bố (k, l, ngưỡng gộp tối thiểu): <link ngay-06/khai-quat.json>
-> - Nhân sự bảo vệ dữ liệu cá nhân và người nhận báo cáo vi phạm: <...>
+- **Cơ sở theo mục đích.** Điểm đón và trả dùng để thực hiện chuyến theo Điều 19 khoản 1 điểm d Luật 91/2025. Tiếp thị SMS chỉ bật khi có đồng ý riêng theo Điều 9. Giữ chứng từ cần thiết theo Điều 19 khoản 1 điểm đ và Điều 41 Luật Kế toán. [Bảng cơ sở](../../ngay-06/co-so-phap-ly.csv)
+- **Bằng chứng đồng ý.** Dùng lựa chọn trống cho từng mục đích. Lưu mã người dùng, mục đích, thời điểm, phiên bản nội dung và lịch sử thay đổi. Cho rút trong Cài đặt hoặc qua Hỗ trợ. Truyền trạng thái ngừng xử lý tới mọi bản sao và bên nhận liên quan.
+- **Yêu cầu của chủ thể.** Nhận qua app, email hỗ trợ hoặc tổng đài. Xác minh bằng tài khoản hoặc kênh liên hệ đã có với dữ liệu tối thiểu. Trưởng chăm sóc khách hàng theo dõi hạn và đối chiếu lineage. Phản hồi trong 2 ngày làm việc và thực hiện theo Điều 5 Nghị định 356. Rút hoặc phản đối 15/20 ngày, xem/sửa/cung cấp 10/15 ngày, xóa 20/30 ngày, với hạn dài hơn khi phải có bên ngoài thực hiện theo điều kiện của nghị định. Thông báo căn cứ của dữ liệu buộc giữ. [Bản đồ mục đích](../../ngay-06/ban-do-muc-dich.csv)
+- **Chuyển ra nước ngoài.** Đã nhận diện API FaceCheck, bản sao kho tài xế, bản sao vận hành app tại Singapore và tệp đối tượng trên nền tảng quảng cáo nước ngoài. SDK và tệp Excel bảo hiểm cần xác minh đích. Chưa có bằng chứng hồ sơ đã nộp. Hoàn thiện hồ sơ cho luồng thuộc diện áp dụng và xác minh hợp đồng, vị trí xử lý, nhà thầu phụ và thời hạn trước khi mở lại.
+- **DPIA.** FaceCheck/SafeScore v0.9 kết luận dừng, rủi ro dự kiến cao nhất 6/9 do lộ sinh trắc. Trưởng vận hành tài xế là người ký đề xuất. Ghi âm khiếu nại chỉ được xem xét triển khai khi đạt các điều kiện trong bản nháp, owner đề xuất là Trưởng chăm sóc khách hàng. Hai bản chờ người có thẩm quyền ký. [Lab 6](../../ngay-06/dpia.md) · [Capstone](../dpia-nhap.md)
+- **Chia sẻ và công bố.** Bài thử 12 dòng đạt k = 3 nhưng l = 1. Với bảng chi tiết đề xuất công bố, đặt ngưỡng nhóm tối thiểu k = 5 và l ≥ 2, đồng thời rà nguy cơ suy luận từ nhóm nhỏ, nguồn dữ liệu ngoài và các lần công bố trước. Nếu không đạt, gộp nhóm, bỏ trường hoặc chỉ chia sẻ thống kê tổng hợp. [Cấu hình bài thử](../../ngay-06/khai-quat.json)
+- **Đầu mối bảo vệ dữ liệu.** Nhân sự bảo vệ dữ liệu cá nhân CaseCo nhận báo cáo nội bộ, điều phối ứng phó và thông báo chủ thể bị ảnh hưởng khi áp dụng. Báo cơ quan chuyên trách bảo vệ dữ liệu cá nhân thuộc Bộ Công an theo Điều 23 Luật 91 và Điều 28–29 Nghị định 356. Nhà cung cấp phải báo kịp thời cho CaseCo để đáp ứng thời hạn.

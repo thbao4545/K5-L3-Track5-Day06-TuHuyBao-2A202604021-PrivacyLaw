@@ -1,2 +1,9 @@
 ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+R1,Lộ ảnh hoặc vector có thể dẫn tới giả mạo và tài xế khó thay đổi sinh trắc học,LO_LOT,3,3,"Mã hóa với khóa tách biệt, phân quyền theo nhiệm vụ, xóa ảnh và yêu cầu bằng chứng xóa phía FaceCheck",Trưởng vận hành tài xế,2,3
+R2,Nhà cung cấp dùng ảnh để huấn luyện ngoài phạm vi xác thực,SAI_MUC_DICH,3,3,"Bỏ điều khoản tái sử dụng, cấm nhà thầu phụ chưa duyệt và xác minh chính sách xóa",Trưởng quản lý nhà cung cấp,1,3
+R3,Nhận diện sai hai lần làm tài xế mất ca và thu nhập,QUYET_DINH_TU_DONG,3,3,"Bỏ khóa hoàn toàn tự động, xác thực thay thế và ưu tiên người duyệt trước khi đình chỉ",Trưởng vận hành tài xế,1,3
+R4,Sao lưu hoặc chuyển tới bên xử lý nước ngoài mà không kiểm soát được việc giữ và chia sẻ tiếp,CHUYEN_NUOC_NGOAI,3,3,"Chặn chuyển cho tới khi lập hồ sơ và ký điều khoản vị trí, truy cập, xóa và nhà thầu phụ. Ưu tiên sao lưu trong nước.",Trưởng quản lý nhà cung cấp,1,3
+R5,GPS ngoài chuyến và SDK làm lộ thói quen hoặc danh bạ của người khác,THU_THUA,3,3,"Tắt SDK và quyền danh bạ, dừng thu ngoài chuyến và chỉ lưu sự kiện cần thiết",Giám đốc sản phẩm tài xế,1,3
+R6,Tài xế không biết điểm ảnh hưởng cuốc và không có cách yêu cầu xem lại,KHONG_MINH_BACH,3,3,"Thông báo riêng trước khi chấm điểm, hiển thị lý do và mở kênh khiếu nại có người xử lý",Trưởng vận hành tài xế,1,3
+R7,Ảnh và GPS còn trong kho hoặc bản sao lưu sau khi hết nhu cầu,LUU_QUA_HAN,3,3,"Thiết lập hạn tự xóa theo trường, giới hạn vòng đời sao lưu và kiểm thử khôi phục có áp lại lệnh xóa",Trưởng vận hành tài xế,1,3
+R8,Cảm biến sai hoặc điều kiện đường khác nhau làm tài xế bị mất thưởng,SAI_SOT,3,3,"Kiểm tra tín hiệu và sai lệch theo thiết bị, cho xem lại sự kiện và tạm dừng hậu quả bất lợi khi đang khiếu nại",Trưởng chính sách tài xế,1,3

@@ -1,2 +1,8 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Xác thực đúng tài xế và chống cho mượn tài khoản,KHONG_CO,tai_xe_id;anh_khuon_mat;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,Luật 91 Điều 9 và Điều 19 khoản 1 điểm d,Hiện chưa chứng minh sinh trắc học cần thiết cho thỏa thuận. Cần xác thực thay thế và xác nhận căn cứ trước khi cân nhắc triển khai.
+P2,Tính điểm an toàn để phát hiện sự kiện lái nguy hiểm,KHONG_CO,tai_xe_id;toc_do;gia_toc;diem_an_toan,Luật 91 Điều 3 và Điều 19 khoản 1 điểm d,Chưa chứng minh giám sát mỗi giây khi mở app là cần thiết. Có thể thử thống kê sự kiện trong chuyến sau khi xác nhận căn cứ.
+P3,Ưu tiên xếp chuyến theo điểm,KHONG_CO,tai_xe_id;diem_an_toan;muc_uu_tien,Luật 91 Điều 3 và Điều 19 khoản 1 điểm d,Mục đích ảnh hưởng thu nhập chưa được chứng minh cần cho thỏa thuận.
+P4,Xét thưởng tháng theo điểm,KHONG_CO,tai_xe_id;diem_an_toan,Luật 91 Điều 3 và Điều 19 khoản 1 điểm d,Phải thẩm định mục đích và điều kiện thưởng riêng.
+P5,Xét kỷ luật theo điểm,KHONG_CO,tai_xe_id;diem_an_toan,Luật 91 Điều 3 và Điều 19 khoản 1 điểm d,Mục đích bổ sung. Tắt chế tài dựa vào điểm cho tới khi có căn cứ và quy trình khiếu nại.
+P6,FaceCheck cải thiện mô hình riêng,KHONG_CO,anh_khuon_mat,"Luật 91 Điều 2, Điều 3 và Điều 9",Loại điều khoản tái sử dụng. Không chấp nhận tuyên bố ẩn danh khi chưa đánh giá khả năng nhận diện lại.
+P7,Khôi phục dữ liệu vận hành nếu có sự cố,THOA_THUAN,tai_xe_id;ket_qua_khop,Luật 91 Điều 19 khoản 1 điểm d và Điều 20,Căn cứ đề xuất chỉ cho dữ liệu vận hành tối thiểu nếu mục đích gốc hợp lệ. Dừng sao lưu kho thô hiện tại.

@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,Điều 19 khoản 1 điểm d Luật 91: điểm đón và trả cần thiết để thực hiện chuyến và tính cước.
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH,Điều 9 Luật 91: khách chưa chủ động đồng ý với mục đích tiếp thị.
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;DUNG_MUC_DICH,Điều 9 Luật 91 và Điều 6 Nghị định 356: ô bật sẵn không chứng minh đồng ý và danh bạ còn chứa dữ liệu của người khác.
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,TOI_THIEU;TRACH_NHIEM,Điều 19 khoản 1 điểm c Luật 91: xác minh thẩm quyền và căn cứ của văn bản rồi cung cấp đúng hành trình được yêu cầu.
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH;TRACH_NHIEM,Điều 7 Luật 91: mua bán dữ liệu cá nhân bị cấm trừ trường hợp luật quy định khác. Đề không nêu ngoại lệ.
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,Điều 3 và Điều 14 Luật 91: lưu ảnh vô thời hạn để phòng khi cần không có mục đích và căn cứ lưu cụ thể.
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,TOI_THIEU;DUNG_MUC_DICH,Điều 19 khoản 1 điểm d Luật 91 áp dụng cho dữ liệu nguồn dùng để thực hiện dịch vụ. Khâu tạo số liệu điều phối phải dùng nguồn được phép xử lý theo Điều 11. Bảng gộp thực sự không nhận diện được cá nhân nằm ngoài định nghĩa dữ liệu cá nhân tại Điều 2.
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,TOI_THIEU;DUNG_MUC_DICH,Điều 19 khoản 1 điểm a Luật 91: khi SOS phản ánh tình huống cấp bách thì chia sẻ vị trí cần thiết cho người liên hệ và dừng khi hết tình huống.

@@ -1,2 +1,12 @@
 buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
-A1,app_tai_xe,kho_tai_xe,thoi_diem_quet,VN,CASECO,"Ví dụ: sửa, thêm trường, rồi viết tiếp các mũi tên còn lại"
+A1,kho_tai_xe,app_tai_xe,anh_cccd,VN,CASECO,Ảnh căn cước đã lưu lúc tuyển được dùng khi gửi yêu cầu. Kiểm tra đường cấp ảnh thực tế.
+A2,app_tai_xe,facecheck_sg,anh_khuon_mat;anh_cccd,NUOC_NGOAI,BEN_XU_LY,API tại Singapore. Vai trò này chỉ áp dụng cho xác thực theo chỉ dẫn.
+A3,facecheck_sg,app_tai_xe,vector_khuon_mat;ket_qua_khop,VN,CASECO,API trả vector và kết quả khớp về CaseCo.
+A4,app_tai_xe,kho_tai_xe,tai_xe_id;anh_khuon_mat;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,VN,CASECO,Lưu ở TP.HCM. Hai lần không khớp kích hoạt khóa tự động theo thiết kế.
+B1,app_tai_xe,kho_tai_xe,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,Gửi 5 phút một lần ngay cả khi app mở ngoài chuyến.
+B2,kho_tai_xe,mo_hinh_safescore,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,Tính điểm tuần. Xử lý nội bộ tại Việt Nam là giả định cần kiểm chứng.
+B3,mo_hinh_safescore,xep_chuyen,tai_xe_id;diem_an_toan;muc_uu_tien,VN,CASECO,Điểm thấp làm giảm cơ hội nhận chuyến.
+B4,mo_hinh_safescore,thuong_ky_luat,tai_xe_id;diem_an_toan,VN,CASECO,Dùng điểm để xét thưởng và kỷ luật.
+B5,mo_hinh_safescore,kho_tai_xe,tai_xe_id;diem_an_toan,VN,CASECO,Lưu điểm tuần là giả định thiết kế cần kiểm chứng.
+C1,kho_tai_xe,sao_luu_sg,tai_xe_id;anh_cccd;anh_khuon_mat;vector_khuon_mat;ket_qua_khop;thoi_diem_quet;toa_do_gps;toc_do;gia_toc;diem_an_toan,NUOC_NGOAI,BEN_XU_LY,Sao lưu cả kho hằng đêm sang Singapore. Xác minh phạm vi bản sao.
+C2,app_tai_xe,sdk_phan_tich,danh_ba_dien_thoai;danh_sach_ung_dung,NUOC_NGOAI,BEN_THU_BA,Địa điểm và vai trò chưa xác minh. Tạm đánh dấu nước ngoài theo quy ước handout. Chặn SDK.
