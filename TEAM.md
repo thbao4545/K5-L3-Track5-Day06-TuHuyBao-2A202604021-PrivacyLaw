@@ -1,34 +1,29 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo DPIA của chúng tôi**
+- **Hình thức** — Bài làm cá nhân.
+- **Lớp** — AI20K, K5, Track 5.
+- **Đọc chéo DPIA** — Chưa có nhóm đọc chéo.
 
 ## Thành viên
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 6 và capstone Ngày 6 vào cột Phân công.
-
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | thbao4545 | Từ Huy Bảo | 2A202604021 | Làm cá nhân các phần Lab 6 và Capstone Ngày 6. |
 
 ## Vai trong ba chu trình và Lab 6
 
-Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to đặc tả và yêu cầu, giữ giờ, đối chiếu luật trên slide), **Người chạy** (chạy script, ghi kết quả vào `ngay-06/lab-6.md`).
+Vì bài làm cá nhân, cùng một người đảm nhiệm cả ba vai.
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · cơ sở pháp lý | | | |
-| Chu trình 2 · yêu cầu của chủ thể | | | |
-| Chu trình 3 · k-ẩn danh | | | |
-| Lab 6 | | | |
+| Chu trình 1 · Cơ sở pháp lý | thbao4545 | thbao4545 | thbao4545 |
+| Chu trình 2 · Yêu cầu của chủ thể | thbao4545 | thbao4545 | thbao4545 |
+| Chu trình 3 · k-ẩn danh | thbao4545 | thbao4545 | thbao4545 |
+| Lab 6 · DPIA | thbao4545 | thbao4545 | thbao4545 |
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+### @thbao4545
 
-### @ten-github
-
-- Việc đã làm:
-- Điều học được:
+- **Việc đã làm** — Phân tích bốn màn hình A–D theo năm tiêu chí đồng ý và rà các bản sao dữ liệu khi khách yêu cầu xóa.
+- **Điều học được** — Nút bấm có thể thể hiện hành động chủ động. Tính tự nguyện là tiêu chí riêng, cần xem người dùng có thể từ chối mà vẫn sử dụng dịch vụ hay làm việc được hay không.
